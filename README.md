@@ -61,7 +61,7 @@ Developed an interactive dashboard to monitor customer churn and understand impo
 
 ## 📊 Dashboard Preview
 
-![Churn Analysis Dashboard](images/churn_dashboard.png)
+![Churn Analysis Summary](images/churn_dash.jpeg)
 
 ## 📈 Key Business Insights
 
