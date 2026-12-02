@@ -59,17 +59,19 @@ Developed an interactive dashboard to monitor customer churn and understand impo
 
 **Dashboard Preview**
 
-![Telco Customer Churn Dashboard](dashboard.jpg)
+## 📊 Dashboard Preview
+
+![Churn Analysis Dashboard](images/churn_dashboard.png)
 
 ## 📈 Key Business Insights
 
 Add your actual findings from your SQL analysis and Power BI dashboard here.
 
-- **Overall Churn:** [Add your churn rate]
-- **Contract Analysis:** [Add the contract type with the highest churn]
-- **Tenure Analysis:** [Add the tenure group with the highest churn]
-- **Payment Method:** [Add your key payment method finding]
-- **Customer Segmentation:** [Add your most important segment finding]
+- **Overall Churn:** 26.54%
+- **Contract Analysis:**Month-to-month customers have the highest churn rate at 42.71%.
+- **Tenure Analysis:** Customers with only 1 month of tenure have the highest churn rate at 61.99%.
+- **Payment Method:** Electronic check users have the highest churn rate at 45.29%.
+- **Customer Segmentation:** Short-tenure customers using month-to-month contracts and electronic checks represent a high-risk customer segment.
 
 ## 💡 Business Recommendations
 
